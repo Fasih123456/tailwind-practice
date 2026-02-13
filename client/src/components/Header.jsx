@@ -3,7 +3,7 @@ import NavItem from "@/components/NavItem";
 function Header() {
   return (
     <>
-      <div className="flex bg-white h-16 items-center pl-8">
+      <div className="flex bg-white h-[12vh] items-center pl-8">
         <div className="w-1/4">
           <p>This is the icon</p>
         </div>

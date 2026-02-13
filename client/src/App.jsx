@@ -1,11 +1,12 @@
 import Header from "./components/Header";
-import { Button } from "./components/ui/button";
+import Hero from "./components/Hero";
 
 function App() {
   return (
     <>
       <div>
         <Header />
+        <Hero />
       </div>
     </>
   );

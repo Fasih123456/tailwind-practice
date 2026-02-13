@@ -8,7 +8,7 @@ export default function NavItem({ children }) {
       {children}
 
       <span
-        className="absolute left-1/2 bottom-2 h-[2px] bg-black
+        className="absolute left-1/2 bottom-2 h-0.5 bg-black
              w-0 -translate-x-1/2
              transition-all duration-300
              group-hover:w-[75%]"
@@ -16,6 +16,3 @@ export default function NavItem({ children }) {
     </h2>
   );
 }
-
-#0f0147
-#001d3d
